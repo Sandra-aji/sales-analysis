@@ -43,6 +43,10 @@ Interactive dashboards were created using Tableau to analyze:
 - Discount vs profit relationship
 - Regional performance
 
+
+<img width="1920" height="1080" alt="Screenshot (24)" src="https://github.com/user-attachments/assets/4469fb2e-294c-4e39-9623-c4b60f26b3a3" />
+<img width="1920" height="1080" alt="Screenshot (26)" src="https://github.com/user-attachments/assets/c5cf6037-e024-417d-bcce-4c3ee580f52b" />
+
 ## Dataset
 Global Superstore Dataset
 
